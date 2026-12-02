@@ -6,10 +6,13 @@ backend:
   name: github
   repo: suifeng999/wesci-site
   branch: main
+  # Public OAuth App client ID (safe to commit; it is not a secret).
+  client_id: Ov23liHTVFDcLk5qEhXg
   # auth_endpoint points to the OAuth proxy Worker deployed on Cloudflare.
   # Replace <WORKER_SUBDOMAIN> after deploying oauth-worker/index.js.
   auth_endpoint: https://wesci-cms-auth.<WORKER_SUBDOMAIN>.workers.dev
-  app_id: wesci-cms
+  # NOTE: no app_id here. app_id is for GitHub Apps; this setup uses an
+  # OAuth App through the proxy Worker, so including it would break login.
 
 site_url: https://www.wesci.world
 logo_url: https://www.wesci.world/assets/img/wesci-logo.png
