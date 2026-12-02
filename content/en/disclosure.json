@@ -1,0 +1,49 @@
+{
+  "title": "Information Disclosure | WESCI",
+  "kicker": "Information Disclosure",
+  "hero": "Information Disclosure",
+  "sub": "Framework for openness, accountability and public access to official information.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Principle",
+      "paras": [
+        "The Constitution provides for information disclosure in accordance with the law, so that participants and the public can be informed of, participate in, express views on and oversee major matters and systems. The President implements information disclosure and accepts oversight."
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Disclosure categories",
+      "items": [
+        {
+          "title": "Annual Reports",
+          "text": "Annual work reports of the Academy."
+        },
+        {
+          "title": "Audit Reports",
+          "text": "Independent audit of the annual report for each fiscal year."
+        },
+        {
+          "title": "Asset Inventory Results",
+          "text": "Asset registration and inventory results made public."
+        },
+        {
+          "title": "Major Announcements",
+          "text": "Announcements on major matters approved for release."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "Release status",
+      "text": "Documents are not published in this phase. This page establishes the framework and archive structure only. Specific documents will be released after written release authorization and review by the responsible departments."
+    },
+    {
+      "type": "section",
+      "heading": "Review pathway",
+      "paras": [
+        "Material is prepared by the responsible department, reviewed by the Secretariat, and released only after authorization. Published files carry a title, release date and responsible department."
+      ]
+    }
+  ]
+}

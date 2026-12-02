@@ -1,0 +1,71 @@
+{
+  "title": "About WESCI | WESCI",
+  "kicker": "About WESCI",
+  "hero": "About the Academy",
+  "sub": "Founding ideas, purpose, governance and organizational structure of WESCI.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Founding idea",
+      "paras": [
+        "Humanity is the highest living subject capable of changing the interaction between people and natural ecology, and the group most responsible for maintaining the good ecology of the Earth. Ecology here includes natural ecology as well as the relationships between people and nature and between people and the environment. It is ecology without national borders, described by the founders as Community of Common Ecology."
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Purpose",
+      "paras": [
+        "To attract global talent, enthusiasts and volunteers; to pool efforts to spread the idea of Community of Common Ecology; to carry out social activities beneficial to good ecology; to advance ecological science and technology; and to maintain good ecology continuously."
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Governance",
+      "paras": [
+        "The Council is the highest decision-making body and the body responsible for property management. The President is the highest executive officer. The Finance Center and the Department of Discipline and Legal Affairs report directly to the Council. Decision-making and execution are separated; finance is independent; academic and operational lines are separated; branches, liaison offices and ecosystem partners are centrally managed; and academic honors remain independent."
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Organizational lines",
+      "items": [
+        {
+          "title": "Secretary-General line",
+          "text": "Non-academic operations, including the Secretariat, membership departments and the Network & Data Department."
+        },
+        {
+          "title": "Vice President, Academic line",
+          "text": "Scientific and academic work, including the Think Tank, Standards and Evaluation Departments."
+        },
+        {
+          "title": "Fellow Faculty",
+          "text": "The highest peer review and academic advisory body, composed of all Fellows; it does not exercise administrative functions."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "Official document",
+      "text": "The Constitution of the World Academy of Ecology Sciences is the authoritative source for all statements on this site. English is the official language; non-English versions require Council confirmation to take effect."
+    },
+    {
+      "type": "cta",
+      "heading": "Continue reading",
+      "text": "Explore the work and structure of WESCI.",
+      "links": [
+        {
+          "label": "Science & Work",
+          "href": "work.html"
+        },
+        {
+          "label": "Network & Partners",
+          "href": "network.html"
+        },
+        {
+          "label": "Information Disclosure",
+          "href": "disclosure.html"
+        }
+      ]
+    }
+  ]
+}

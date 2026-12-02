@@ -1,0 +1,38 @@
+{
+  "title": "Contact | WESCI",
+  "kicker": "Contact",
+  "hero": "Contact WESCI",
+  "sub": "Choose the inquiry type so your message reaches the right department.",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "Inquiry routing",
+      "items": [
+        {
+          "title": "General Inquiry",
+          "text": "Routed to the Secretariat."
+        },
+        {
+          "title": "Membership Inquiry",
+          "text": "Routed to the Institution Membership Department or the Individual Membership Department."
+        },
+        {
+          "title": "Partnership Inquiry",
+          "text": "Routed to the Secretariat and the relevant evaluating department."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "Official contact",
+      "text": "All inquiries are received at the single official address below and routed internally by the Secretariat. Please use the form or write to us directly."
+    },
+    {
+      "type": "section",
+      "heading": "Email",
+      "paras": [
+        "secretariat@wesci.world"
+      ]
+    }
+  ]
+}

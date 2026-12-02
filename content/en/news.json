@@ -1,0 +1,42 @@
+{
+  "title": "News & Publications | WESCI",
+  "kicker": "News & Publications",
+  "hero": "News & Publications",
+  "sub": "Announcements, official documents, research reports and media resources.",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "Publication categories",
+      "items": [
+        {
+          "title": "News",
+          "text": "Updates on WESCI activities and work."
+        },
+        {
+          "title": "Official Documents",
+          "text": "Official documents presented in English, the official language of WESCI."
+        },
+        {
+          "title": "Research Reports & Perspectives",
+          "text": "Reports and academic perspectives produced through the academic line."
+        },
+        {
+          "title": "Media Resources",
+          "text": "Approved media materials and resources."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "Publication status",
+      "text": "No items have been published in this phase. Content will be added after the responsible departments confirm and authorize publication."
+    },
+    {
+      "type": "section",
+      "heading": "Publication rules",
+      "paras": [
+        "Academic and standards content is provided by the Think Tank, Standards and Evaluation Departments. Official documents are published in English. Each item shows its title, release date and responsible department."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "首页 | WESCI",
+  "kicker": "世界生态科学研究院",
+  "hero": "共同体生态",
+  "sub": "一家在美国注册的国际生态科学组织，通过调查与研究、信息与咨询、标准与规范、评估与评价、科技交流，推动没有国界的生态合作。",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "主题理念",
+      "paras": [
+        "最广泛的公众参与（multitudinousness）",
+        "开放包容（tolerance）",
+        "坚持基本理念与规则（persistence）"
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "五类长期工作",
+      "items": [
+        {
+          "title": "生态调查与研究",
+          "text": "开展生态系统实地调查与研究。"
+        },
+        {
+          "title": "生态信息与咨询",
+          "text": "提供生态领域的信息与咨询服务。"
+        },
+        {
+          "title": "生态标准与规范",
+          "text": "研发国际生态标准与技术规范。"
+        },
+        {
+          "title": "生态评估与评价",
+          "text": "依照公开标准开展生态系统状况评估。"
+        },
+        {
+          "title": "生态科技交流",
+          "text": "推动生态科学与技术的交流合作。"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "快速入口",
+      "text": "了解 WESCI 的核心领域。",
+      "links": [
+        {
+          "label": "会员",
+          "href": "membership.html"
+        },
+        {
+          "label": "科学与工作",
+          "href": "work.html"
+        },
+        {
+          "label": "荣誉与 Fellow",
+          "href": "fellows.html"
+        },
+        {
+          "label": "世界生态论坛",
+          "href": "forum.html"
+        },
+        {
+          "label": "信息公开",
+          "href": "disclosure.html"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "官方语言说明",
+      "text": "英语为 WESCI 官方语言，所有公开官方文件均以英文展示；其他语言版本仅为辅助阅读版本。"
+    },
+    {
+      "type": "cta",
+      "heading": "参与 WESCI",
+      "text": "加入共同体生态。",
+      "links": [
+        {
+          "label": "成为会员",
+          "href": "membership.html"
+        },
+        {
+          "label": "开展合作",
+          "href": "network.html"
+        },
+        {
+          "label": "联系 WESCI",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+# WESCI Decap CMS configuration
+# English is the official collection; Chinese is a translation collection.
+# Edit here, save, and Cloudflare Pages rebuilds the site automatically.
+
+backend:
+  name: github
+  repo: suifeng999/wesci-site
+  branch: main
+  # auth_endpoint points to the OAuth proxy Worker deployed on Cloudflare.
+  # Replace <WORKER_SUBDOMAIN> after deploying oauth-worker/index.js.
+  auth_endpoint: https://wesci-cms-auth.<WORKER_SUBDOMAIN>.workers.dev
+  app_id: wesci-cms
+
+site_url: https://www.wesci.world
+logo_url: https://www.wesci.world/assets/img/wesci-logo.png
+display_url: https://www.wesci.world
+
+# Editors author in the browser; the site stays a static build.
+publish_mode: editorial_workflow
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+# ------------------------------------------------------------------
+# Reusable field definitions are inlined per collection because Decap
+# does not support YAML anchors reliably across collections.
+# ------------------------------------------------------------------
+collections:
+  - name: "pages_en"
+    label: "English Pages (Official)"
+    label_singular: "English page"
+    folder: "content/en"
+    format: "json"
+    extension: "json"
+    slug: "{{slug}}"
+    description: >-
+      Official English content. English is the authoritative version of WESCI.
+    fields:
+      - { label: "Page title (browser tab)", name: "title", widget: "string" }
+      - { label: "Kicker (breadcrumb)", name: "kicker", widget: "string" }
+      - { label: "Hero heading", name: "hero", widget: "string" }
+      - { label: "Hero subtitle", name: "sub", widget: "text" }
+      - label: "Content blocks"
+        name: "blocks"
+        widget: "list"
+        types:
+          - label: "Text section"
+            name: "section"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Paragraphs"
+                name: "paras"
+                widget: "list"
+                field: { label: "Paragraph", name: "para", widget: "text" }
+          - label: "Cards"
+            name: "cards"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Cards"
+                name: "items"
+                widget: "list"
+                field:
+                  label: "Card"
+                  name: "card"
+                  widget: "object"
+                  fields:
+                    - { label: "Title", name: "title", widget: "string" }
+                    - { label: "Text", name: "text", widget: "text" }
+          - label: "Bullet list"
+            name: "list"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Items"
+                name: "items"
+                widget: "list"
+                field: { label: "Item", name: "item", widget: "text" }
+          - label: "Steps"
+            name: "steps"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Steps"
+                name: "items"
+                widget: "list"
+                field:
+                  label: "Step"
+                  name: "step"
+                  widget: "object"
+                  fields:
+                    - { label: "Title", name: "title", widget: "string" }
+                    - { label: "Text", name: "text", widget: "text" }
+          - label: "Note / callout"
+            name: "note"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Text", name: "text", widget: "text" }
+          - label: "Call to action"
+            name: "cta"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Text", name: "text", widget: "text" }
+              - label: "Buttons"
+                name: "links"
+                widget: "list"
+                field:
+                  label: "Button"
+                  name: "link"
+                  widget: "object"
+                  fields:
+                    - { label: "Label", name: "label", widget: "string" }
+                    - { label: "Link (page file, e.g. contact.html)", name: "href", widget: "string" }
+
+  - name: "pages_zh"
+    label: "Chinese Pages (Translation)"
+    label_singular: "Chinese page"
+    folder: "content/zh"
+    format: "json"
+    extension: "json"
+    slug: "{{slug}}"
+    description: >-
+      Unofficial Chinese translation. In case of discrepancy, the English original prevails.
+    fields:
+      - { label: "Page title (browser tab)", name: "title", widget: "string" }
+      - { label: "Kicker (breadcrumb)", name: "kicker", widget: "string" }
+      - { label: "Hero heading", name: "hero", widget: "string" }
+      - { label: "Hero subtitle", name: "sub", widget: "text" }
+      - label: "Content blocks"
+        name: "blocks"
+        widget: "list"
+        types:
+          - label: "Text section"
+            name: "section"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Paragraphs"
+                name: "paras"
+                widget: "list"
+                field: { label: "Paragraph", name: "para", widget: "text" }
+          - label: "Cards"
+            name: "cards"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Cards"
+                name: "items"
+                widget: "list"
+                field:
+                  label: "Card"
+                  name: "card"
+                  widget: "object"
+                  fields:
+                    - { label: "Title", name: "title", widget: "string" }
+                    - { label: "Text", name: "text", widget: "text" }
+          - label: "Bullet list"
+            name: "list"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Items"
+                name: "items"
+                widget: "list"
+                field: { label: "Item", name: "item", widget: "text" }
+          - label: "Steps"
+            name: "steps"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Steps"
+                name: "items"
+                widget: "list"
+                field:
+                  label: "Step"
+                  name: "step"
+                  widget: "object"
+                  fields:
+                    - { label: "Title", name: "title", widget: "string" }
+                    - { label: "Text", name: "text", widget: "text" }
+          - label: "Note / callout"
+            name: "note"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Text", name: "text", widget: "text" }
+          - label: "Call to action"
+            name: "cta"
+            widget: "object"
+            summary: "{{heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Text", name: "text", widget: "text" }
+              - label: "Buttons"
+                name: "links"
+                widget: "list"
+                field:
+                  label: "Button"
+                  name: "link"
+                  widget: "object"
+                  fields:
+                    - { label: "Label", name: "label", widget: "string" }
+                    - { label: "Link (page file, e.g. contact.html)", name: "href", widget: "string" }

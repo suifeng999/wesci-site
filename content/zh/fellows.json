@@ -1,0 +1,65 @@
+{
+  "title": "荣誉与 Fellow | WESCI",
+  "kicker": "荣誉与 Fellow",
+  "hero": "最高学术荣誉",
+  "sub": "Fellow of WESCI 与 Distinguished Fellow of WESCI。",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "两类荣誉",
+      "items": [
+        {
+          "title": "Fellow of WESCI（FWESCI）",
+          "text": "WESCI 最高学术荣誉。入选需具备科学家及以上身份，或由理事会特邀。"
+        },
+        {
+          "title": "Distinguished Fellow of WESCI（DFWESCI）",
+          "text": "最高学术荣誉中的杰出层级，遵循同样的独立性原则。"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "独立性声明",
+      "text": "Fellow 与 Distinguished Fellow 为终身学术荣誉，不属于任何国家院士体系，与他国院士称号无等同或替代关系。严重学术不端可撤销荣誉并发布声明。"
+    },
+    {
+      "type": "steps",
+      "heading": "评审流程",
+      "items": [
+        {
+          "title": "提名",
+          "text": "在 Fellow Faculty 流程内提出。"
+        },
+        {
+          "title": "同行评议",
+          "text": "由最高同行评议与学术咨询机构 Fellow Faculty 进行。"
+        },
+        {
+          "title": "学术复审",
+          "text": "由学术副校长复审。"
+        },
+        {
+          "title": "会长审核",
+          "text": "由会长审核。"
+        },
+        {
+          "title": "理事会终审",
+          "text": "最终报理事会批准。"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "行政支持",
+      "paras": [
+        "智库部为 Fellow Faculty 提供行政支持。Fellow Faculty 不行使行政职能。"
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "内容状态",
+      "text": "现任 Fellow 与 Distinguished Fellow 名单将在相关部门确认后发布。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "联系 | WESCI",
+  "kicker": "联系",
+  "hero": "联系 WESCI",
+  "sub": "请选择咨询类型，以便信息转达至相应部门。",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "咨询分流",
+      "items": [
+        {
+          "title": "一般咨询",
+          "text": "转达秘书处。"
+        },
+        {
+          "title": "会员咨询",
+          "text": "转达机构会员部或个人会员部。"
+        },
+        {
+          "title": "合作咨询",
+          "text": "转达秘书处及相关评估部门。"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "官方联系邮箱",
+      "text": "所有咨询由下列唯一官方邮箱统一接收，并由秘书处内部分流。请使用下方表单或直接来信。"
+    },
+    {
+      "type": "section",
+      "heading": "电子邮箱",
+      "paras": [
+        "secretariat@wesci.world"
+      ]
+    }
+  ]
+}

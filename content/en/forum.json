@@ -1,0 +1,63 @@
+{
+  "title": "World Ecology Forum | WESCI",
+  "kicker": "World Ecology Forum",
+  "hero": "World Ecology Forum",
+  "sub": "WEcoF — a large-scale academic and industry exchange conference initiated by WESCI.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "About WEcoF",
+      "paras": [
+        "The World Ecology Forum is a large ecology academic and industry release and exchange conference initiated by WESCI. The main conference is, in principle, held every two to three years. Sub-venues may be established upon application and approval."
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Agenda directions",
+      "items": [
+        "Exchange of ecological science, technology and industry achievements.",
+        "Evaluation and recognition of major breakthroughs.",
+        "Announcement of new Fellows and Distinguished Fellows.",
+        "Recognition of contributions to ecological improvement."
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Responsibilities",
+      "items": [
+        {
+          "title": "Organizing Committee",
+          "text": "Full-cycle planning, logistics coordination, participation organization and activity management."
+        },
+        {
+          "title": "Academic line",
+          "text": "Academic content, expert invitation and release of results, coordinated by the Vice President, Academic line."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "Current phase",
+      "text": "Online registration, abstract submission and multi-language conference pages are planned for a later phase. This page currently presents the forum system only."
+    },
+    {
+      "type": "cta",
+      "heading": "Related",
+      "text": "Explore related work areas.",
+      "links": [
+        {
+          "label": "Science & Work",
+          "href": "work.html"
+        },
+        {
+          "label": "Honors & Fellows",
+          "href": "fellows.html"
+        },
+        {
+          "label": "Contact",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ]
+}

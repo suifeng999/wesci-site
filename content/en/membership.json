@@ -1,0 +1,76 @@
+{
+  "title": "Membership | WESCI",
+  "kicker": "Membership",
+  "hero": "Membership",
+  "sub": "Institution and individual membership, application pathway, rights and obligations.",
+  "blocks": [
+    {
+      "type": "note",
+      "heading": "Status boundary",
+      "text": "Membership is a registered academic and activity participation status. It does not involve WESCI governance or decision-making. Members do not hold voting rights in Council elections or in decisions on major matters."
+    },
+    {
+      "type": "cards",
+      "heading": "Two membership categories",
+      "items": [
+        {
+          "title": "Institution Membership",
+          "text": "Consulting, mentor and senior institutions, categorized by ecological influence and contribution."
+        },
+        {
+          "title": "Individual Membership",
+          "text": "Scientists, experts, observers, informants and volunteers."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Application pathway",
+      "items": [
+        {
+          "title": "1. Written application",
+          "text": "Submit a written application to the relevant membership department."
+        },
+        {
+          "title": "2. Initial review",
+          "text": "The relevant membership department conducts the initial review."
+        },
+        {
+          "title": "3. Academic review",
+          "text": "The Think Tank Department reviews academic qualifications; special cases are submitted to the President's Executive Meeting."
+        },
+        {
+          "title": "4. Registration",
+          "text": "The Secretariat registers the membership, issues the certificate and announces it through official channels."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Rights and obligations",
+      "items": [
+        "Certificate of membership and access to relevant resources and support.",
+        "Recommendation rights and access to relevant international standards and norms.",
+        "Apply to use the WESCI mark, establish branches or service bodies, and set up forum sub-venues, subject to approval.",
+        "Individual members may participate in activities, apply to become staff, and seek evaluation and advancement.",
+        "Support the purpose of the Constitution, maintain good ecology, share non-confidential ecological data, and pay fees as required."
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "Online services",
+      "text": "Online member registration, login, certificates, renewal and application tracking are not available in the current phase. This page presents the membership system only. For inquiries, please use the Contact page."
+    },
+    {
+      "type": "cta",
+      "heading": "Inquiry",
+      "text": "Questions about membership?",
+      "links": [
+        {
+          "label": "Contact WESCI",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ]
+}

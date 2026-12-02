@@ -1,0 +1,11 @@
+name = "wesci-cms-auth"
+main = "index.js"
+compatibility_date = "2026-11-28"
+
+# Set secrets with:
+#   wrangler secret put GITHUB_CLIENT_ID
+#   wrangler secret put GITHUB_CLIENT_SECRET
+# They are deliberately NOT stored in this file or in the site repository.
+
+[vars]
+ALLOWED_ORIGIN = "https://www.wesci.world"

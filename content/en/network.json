@@ -1,0 +1,49 @@
+{
+  "title": "Network & Partners | WESCI",
+  "kicker": "Network & Partners",
+  "hero": "Network & Partners",
+  "sub": "Branch offices, liaison offices and ecosystem partners are centrally managed.",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "Three types of entities",
+      "items": [
+        {
+          "title": "Branch Offices",
+          "text": "Established through initial review by the Secretariat, re-review by the President, and final authorization by the Council."
+        },
+        {
+          "title": "Liaison Offices",
+          "text": "Established through initial review by the Secretary-General and approval by the President."
+        },
+        {
+          "title": "Ecosystem Partners",
+          "text": "Assessed by the Evaluation Department, reviewed by the Secretariat for qualifications and agreements, and finally approved by the President."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "Terminology",
+      "text": "A liaison office is a liaison entity, not a management authority. All three types of entities are subject to centralized management and approval."
+    },
+    {
+      "type": "section",
+      "heading": "Application pathway",
+      "paras": [
+        "Inquiries about establishing a branch office, liaison office or ecosystem partnership should be sent through the Contact page, with a brief description of the proposed entity, its ecological work and the region concerned. The relevant department will advise on the required documents and review steps."
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Inquiry",
+      "text": "Interested in working with WESCI?",
+      "links": [
+        {
+          "label": "Contact WESCI",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ]
+}

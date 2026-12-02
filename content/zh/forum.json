@@ -1,0 +1,63 @@
+{
+  "title": "世界生态论坛 | WESCI",
+  "kicker": "世界生态论坛",
+  "hero": "世界生态论坛",
+  "sub": "WEcoF — 由 WESCI 发起的大型生态学术与产业发布交流会议。",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "论坛简介",
+      "paras": [
+        "世界生态论坛是由 WESCI 发起的大型生态学术与产业发布交流会议。主会原则上每 2 至 3 年召开一次，分会场可依程序申请设置。"
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "议程方向",
+      "items": [
+        "生态科技与产业交流。",
+        "重大突破的评价与表彰。",
+        "新晋 Fellow 与 Distinguished Fellow 的宣布。",
+        "生态改善贡献表彰。"
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "职责分工",
+      "items": [
+        {
+          "title": "论坛组委会",
+          "text": "负责论坛与学术年会全流程策划、后勤协调、参会组织与活动管理。"
+        },
+        {
+          "title": "学术线",
+          "text": "负责学术内容、专家邀请与成果发布，由学术副校长线协同承担。"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "当前阶段",
+      "text": "在线报名、摘要投稿与多语言会议页面规划在后续阶段建设。本页面目前仅介绍论坛制度。"
+    },
+    {
+      "type": "cta",
+      "heading": "相关内容",
+      "text": "查看相关的工作领域。",
+      "links": [
+        {
+          "label": "科学与工作",
+          "href": "work.html"
+        },
+        {
+          "label": "荣誉与 Fellow",
+          "href": "fellows.html"
+        },
+        {
+          "label": "联系",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ]
+}

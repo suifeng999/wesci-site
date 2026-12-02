@@ -1,0 +1,13 @@
+# Python build artifacts
+__pycache__/
+*.pyc
+
+# Note: generated HTML files ARE committed on purpose.
+# This way the site is fully usable even before the Pages build command is
+# configured; Cloudflare Pages simply regenerates them from content/*.json
+# on each edit, which keeps them in sync.
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,94 @@
+{
+  "title": "Home | WESCI",
+  "kicker": "World Academy of Ecology Sciences",
+  "hero": "Community of Common Ecology",
+  "sub": "An international academy registered in the United States, advancing ecology without borders through research, information, standards, evaluation and exchange.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Our themes",
+      "paras": [
+        "multitudinousness — the broadest public participation",
+        "tolerance — openness and inclusion",
+        "persistence — holding fast to fundamental ideas and rules"
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Five long-term work areas",
+      "items": [
+        {
+          "title": "Ecological Investigation & Research",
+          "text": "Field investigation and research on ecosystems."
+        },
+        {
+          "title": "Information & Consultation",
+          "text": "Ecological information and consultation services."
+        },
+        {
+          "title": "Standards & Norms",
+          "text": "International ecological standards and technical norms."
+        },
+        {
+          "title": "Evaluation & Assessment",
+          "text": "Assessment of ecosystem conditions against published standards."
+        },
+        {
+          "title": "Science & Technology Exchange",
+          "text": "Exchange of ecological science and technology."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Quick access",
+      "text": "Explore the core areas of WESCI.",
+      "links": [
+        {
+          "label": "Membership",
+          "href": "membership.html"
+        },
+        {
+          "label": "Science & Work",
+          "href": "work.html"
+        },
+        {
+          "label": "Honors & Fellows",
+          "href": "fellows.html"
+        },
+        {
+          "label": "World Ecology Forum",
+          "href": "forum.html"
+        },
+        {
+          "label": "Information Disclosure",
+          "href": "disclosure.html"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "heading": "Official language",
+      "text": "English is the official language of WESCI. All public official documents are presented in English; other language versions are provided for reference only."
+    },
+    {
+      "type": "cta",
+      "heading": "Get involved",
+      "text": "Join the community of common ecology.",
+      "links": [
+        {
+          "label": "Become a member",
+          "href": "membership.html"
+        },
+        {
+          "label": "Work with us",
+          "href": "network.html"
+        },
+        {
+          "label": "Contact WESCI",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ]
+}
