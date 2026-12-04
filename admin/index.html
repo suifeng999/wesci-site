@@ -11,10 +11,38 @@
   #loading { display: flex; align-items: center; justify-content: center; height: 100%; flex-direction: column; gap: 12px; color: #1b5e20; }
   .spinner { width: 34px; height: 34px; border: 3px solid #c8e0ca; border-top-color: #1b5e20; border-radius: 50%; animation: spin 0.9s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
+  #fallback { display: none; max-width: 560px; margin: 80px auto; text-align: center; line-height: 1.8; color: #333; }
+  #nc-root { position: relative; z-index: 1; }
 </style>
 </head>
 <body>
 <div id="loading"><div class="spinner"></div><div>Loading WESCI Content Manager…</div></div>
-<script src="https://unpkg.com/decap-cms@3.3.3/dist/decap-cms.js"></script>
+<div id="fallback">
+  <p><strong>Unable to load the editor.</strong></p>
+  <p>Please refresh this page with your browser cache cleared (Ctrl+Shift+R). If it keeps showing, contact the site administrator.</p>
+</div>
+<script>
+  // The CMS bundle is served from this site's own domain (fast in every region).
+  // Decap CMS mounts into #nc-root. Watch for it: once mounted, hide our loader;
+  // if it never mounts within 20s, show a clear message instead of spinning forever.
+  (function () {
+    var attempts = 0;
+    var timer = setInterval(function () {
+      attempts += 1;
+      var root = document.getElementById('nc-root');
+      var loading = document.getElementById('loading');
+      var fallback = document.getElementById('fallback');
+      if (root) {
+        if (loading) { loading.style.display = 'none'; }
+        clearInterval(timer);
+      } else if (attempts >= 200) {
+        if (loading) { loading.style.display = 'none'; }
+        if (fallback) { fallback.style.display = 'block'; }
+        clearInterval(timer);
+      }
+    }, 100);
+  })();
+</script>
+<script src="./decap-cms.js"></script>
 </body>
 </html>
