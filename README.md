@@ -13,7 +13,8 @@ minutes. No server-side runtime is needed for the public website.
 | `content/en/*.json` | Official English page content (10 files) |
 | `content/zh/*.json` | Chinese translation content (10 files) |
 | `admin/` | Decap CMS editor (`index.html`) and its `config.yml` |
-| `oauth-worker/` | Cloudflare Worker for the GitHub OAuth token exchange |
+| `oauth-worker/` | Legacy Cloudflare Worker for GitHub OAuth token exchange (not used by the live site) |
+| `functions/oauth/` | Live login endpoints on the site's own domain: `auth.js` (handshake) and `callback.js` (token exchange) |
 | `assets/` | CSS, JavaScript and the WESCI logo |
 | `validate_site.py` | Self-check for links, assets and content red lines |
 
@@ -47,11 +48,22 @@ python validate_site.py
 
 Then serve the directory with any static server, e.g. `python -m http.server`.
 
-## Before the CMS can go live
+## CMS authentication setup
 
-Two values must be filled in (see `docs/GITHUB_SETUP.md`):
+Login uses Decap CMS's GitHub backend with a Pages Functions OAuth proxy on the
+site's own domain (`www.wesci.world`), so it works reliably in mainland China.
 
-1. `admin/config.yml` — replace `<WORKER_SUBDOMAIN>` in `auth_endpoint` with the
-   deployed OAuth Worker's subdomain, and confirm `repo:` matches your account.
-2. The OAuth Worker secrets `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` must be
-   set in Cloudflare. They are never stored in this repository.
+1. `admin/config.yml` sets `base_url: https://www.wesci.world`,
+   `auth_endpoint: oauth/auth`, `site_domain: www.wesci.world`, plus the public
+   OAuth App client ID.
+2. GitHub OAuth App **Redirect URI** must be
+   `https://www.wesci.world/oauth/callback`.
+3. A Pages **secret** named `GITHUB_CLIENT_SECRET` must be set on the `wesci`
+   Pages project (Settings → Variables and secrets → Add → Secret, Production).
+   `callback.js` reads it from `context.env`; it is never stored in this repo.
+   Adding or changing the secret requires a redeploy to take effect.
+4. If the secret is missing, `/oauth/callback` returns a clear error message
+   instead of silently waiting. Diagnose with:
+   `curl https://www.wesci.world/oauth/callback?code=test`
+
+Secrets are never committed to this public repository.
