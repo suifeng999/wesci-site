@@ -77,13 +77,22 @@ export async function onRequest(context) {
 
   // Fallback path: let the existing Worker perform the exchange. The call is
   // made inside Cloudflare's network, so mainland connectivity is irrelevant.
+  // If the upstream does not return a Decap CMS success message, surface a
+  // clear error instead of forwarding arbitrary HTML (e.g. "Hello World!"),
+  // which otherwise leaves the CMS popup waiting forever.
   try {
     const upstream = new URL(FALLBACK_WORKER);
     upstream.searchParams.set("code", code);
     const res = await fetch(upstream.toString(), { method: "GET" });
     const body = await res.text();
-    if (!res.ok && res.status !== 400) {
-      return htmlResponse("<p>Login service unavailable. Please try again later.</p>", 502);
+    const expectedPrefix = "authorization:github:success:";
+    if (!body || body.indexOf(expectedPrefix) < 0) {
+      return htmlResponse(
+        "<p>Login service is not configured correctly (missing GitHub secret). " +
+          "Please ask the site administrator to set the GITHUB_CLIENT_SECRET " +
+          "secret on this Pages project, then try again.</p>",
+        500
+      );
     }
     return new Response(body, {
       status: res.status,
