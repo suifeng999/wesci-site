@@ -6,14 +6,16 @@ backend:
   name: github
   repo: suifeng999/wesci-site
   branch: main
-  # Public OAuth App client ID (safe to commit; it is not a secret).
-  client_id: Ov23liHTVFDcLk5qEhXg
-  # auth_endpoint points to the OAuth proxy served by Cloudflare Pages Functions
-  # on the site's own domain. This keeps login fast and reliable in mainland
-  # China, and avoids depending on workers.dev or an extra DNS zone.
-  auth_endpoint: https://www.wesci.world/oauth
-  # NOTE: no app_id here. app_id is for GitHub Apps; this setup uses an
-  # OAuth App through the proxy Worker, so including it would break login.
+  # Decap CMS GitHub login uses the Netlify OAuth popup protocol.
+  # base_url is the origin CMS checks for postMessage; auth_endpoint is a
+  # path appended to it. CMS opens: base_url + "/" + auth_endpoint.
+  # Both are served by Cloudflare Pages Functions on the site's own domain,
+  # which is fast and reliable in mainland China.
+  base_url: https://www.wesci.world
+  auth_endpoint: oauth/auth
+  site_domain: www.wesci.world
+  # NOTE: no app_id here. app_id is for GitHub Apps; this setup uses a
+  # standard OAuth App through the proxy, so including it would break login.
 
 site_url: https://www.wesci.world
 logo_url: https://www.wesci.world/assets/img/wesci-logo.png
