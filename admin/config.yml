@@ -9,7 +9,8 @@ backend:
   # Public OAuth App client ID (safe to commit; it is not a secret).
   client_id: Ov23liHTVFDcLk5qEhXg
   # auth_endpoint points to the OAuth proxy Worker deployed on Cloudflare.
-  auth_endpoint: https://wesci-cms-auth.zding-f91.workers.dev
+  # Uses a custom domain on wesci.world because workers.dev is unreliable in mainland China.
+  auth_endpoint: https://auth.wesci.world
   # NOTE: no app_id here. app_id is for GitHub Apps; this setup uses an
   # OAuth App through the proxy Worker, so including it would break login.
 
