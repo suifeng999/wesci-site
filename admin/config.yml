@@ -8,9 +8,10 @@ backend:
   branch: main
   # Public OAuth App client ID (safe to commit; it is not a secret).
   client_id: Ov23liHTVFDcLk5qEhXg
-  # auth_endpoint points to the OAuth proxy Worker deployed on Cloudflare.
-  # Uses a custom domain on wesci.world because workers.dev is unreliable in mainland China.
-  auth_endpoint: https://auth.wesci.world
+  # auth_endpoint points to the OAuth proxy served by Cloudflare Pages Functions
+  # on the site's own domain. This keeps login fast and reliable in mainland
+  # China, and avoids depending on workers.dev or an extra DNS zone.
+  auth_endpoint: https://www.wesci.world/oauth
   # NOTE: no app_id here. app_id is for GitHub Apps; this setup uses an
   # OAuth App through the proxy Worker, so including it would break login.
 
