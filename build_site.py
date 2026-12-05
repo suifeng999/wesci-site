@@ -27,8 +27,8 @@ BANNER = {
         "stat_2": ("One", "shared ecology community"),
     },
     "zh": {
-        "badge": "世界生态科学研究院",
-        "title": "共同体生态",
+        "badge": "世界生态科学院",
+        "title": "生态共同体",
         "lead": "一家在美国注册的国际生态科学组织，通过调查与研究、信息与咨询、标准与规范、评估与评价、科技交流，推动没有国界的生态合作。",
         "buttons": [
             ("成为会员", "membership.html"),
@@ -51,6 +51,12 @@ NAV = [
     ("news", "News & Publications", "新闻与出版"),
     ("disclosure", "Information Disclosure", "信息公开"),
     ("contact", "Contact", "联系"),
+]
+
+# 二期子站入口：与会员站、论坛站双向互通
+EXTERNAL_NAV = [
+    ("Member Portal", "https://member.wesci.world", "会员中心"),
+    ("Community Forum", "https://forum.wesci.world", "社区论坛"),
 ]
 
 def S(h, *paras):
@@ -88,7 +94,7 @@ FOOTER = {
         "official": "官方域名：www.wesci.world",
         "language": "英语为官方语言。本译文非官方文件，如与英文原文不一致，以英文原文为准。",
         "pending": "隐私政策与使用条款：审核中（暂未发布）。",
-        "rights": "世界生态科学研究院 版权所有。",
+        "rights": "世界生态科学院 版权所有。",
     },
 }
 
@@ -216,6 +222,8 @@ def render_page(slug, lang):
         label = zh_label if is_zh else en_label
         active = ' class="active" aria-current="page"' if key == slug else ""
         nav_items.append(f'<a href="{esc(key)}.html"{active}>{esc(label)}</a>')
+    for en_label, href, zh_label in EXTERNAL_NAV:
+        nav_items.append(f'<a href="{href}">{esc(zh_label if is_zh else en_label)}</a>')
     toggle_href = f"../{slug}.html" if is_zh else f"zh/{slug}.html"
     toggle_label = "EN" if is_zh else "中文"
     blocks = "".join(render_block(b, lang, prefix) for b in data["blocks"])
@@ -249,7 +257,7 @@ def render_page(slug, lang):
       <img src="{prefix}assets/img/wesci-logo.png" alt="WESCI" class="brand-logo">
       <span class="brand-text">
         <span class="brand-mark">WESCI</span>
-        <span class="brand-sub">{'世界生态科学研究院' if is_zh else 'World Academy of Ecology Sciences'}</span>
+        <span class="brand-sub">{'世界生态科学院' if is_zh else 'World Academy of Ecology Sciences'}</span>
       </span>
     </a>
     <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">Menu</button>
@@ -275,6 +283,7 @@ def render_page(slug, lang):
     <p>{esc(f["language"])}</p>
     <p>{esc(f["pending"])}</p>
     <p class="footer-rights">© 2026 {esc(f["rights"])}</p>
+    <p class="footer-services">{'<a href="https://member.wesci.world">会员中心</a> · <a href="https://forum.wesci.world">社区论坛</a>' if is_zh else '<a href="https://member.wesci.world">Member Portal</a> · <a href="https://forum.wesci.world">Community Forum</a>'}</p>
   </div>
 </footer>
 <script src="{prefix}assets/js/main.js" data-form-status="{esc(FORM[lang]['success'])}" data-form-error="{esc(FORM[lang]['error'])}" data-email="{esc(SITE_CONFIG['email'])}"></script>
