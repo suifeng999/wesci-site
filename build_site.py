@@ -213,6 +213,47 @@ def render_banner(lang, prefix):
     </div>
   </section>'''
 
+PORTAL = {
+    "en": {
+        "title": "WESCI Online Services",
+        "sub": "One account, three connected sites. Sign in once and move between them freely.",
+        "member": ("Member Portal", "Self-service membership application, application status and the member directory."),
+        "forum": ("Community Forum", "Academic discussions, announcements and the conference platform."),
+        "account": ("Account Center", "Sign in, register and change your password for all WESCI services."),
+        "go": "Go to site",
+    },
+    "zh": {
+        "title": "WESCI 在线服务",
+        "sub": "一个账号，三个互通的网站。登录一次，即可在各站之间自由跳转。",
+        "member": ("会员中心", "自助申请入会、查询申请进度、浏览会员名录。"),
+        "forum": ("社区论坛", "学术交流、公告发布与会议平台。"),
+        "account": ("账号中心", "统一登录、注册与修改密码，通行所有 WESCI 服务。"),
+        "go": "进入网站",
+    },
+}
+
+def render_portal(lang):
+    """首页在线服务入口：一眼可见的三张直达卡片。"""
+    p = PORTAL[lang]
+    cards = ""
+    for href, (name, desc) in [
+        ("https://member.wesci.world", p["member"]),
+        ("https://forum.wesci.world", p["forum"]),
+        ("https://auth.wesci.world", p["account"]),
+    ]:
+        cards += f'''<a class="portal-card" href="{href}">
+      <span class="portal-name">{esc(name)}</span>
+      <span class="portal-desc">{esc(desc)}</span>
+      <span class="portal-go">{esc(p["go"])} →</span>
+    </a>'''
+    return f'''
+  <section class="portal-band">
+    <div class="portal-inner">
+      <div class="portal-head"><h2>{esc(p["title"])}</h2><p>{esc(p["sub"])}</p></div>
+      <div class="portal-grid">{cards}</div>
+    </div>
+  </section>'''
+
 def render_page(slug, lang):
     data = CONTENT[slug][lang]
     is_zh = lang == "zh"
@@ -223,7 +264,7 @@ def render_page(slug, lang):
         active = ' class="active" aria-current="page"' if key == slug else ""
         nav_items.append(f'<a href="{esc(key)}.html"{active}>{esc(label)}</a>')
     for en_label, href, zh_label in EXTERNAL_NAV:
-        nav_items.append(f'<a href="{href}">{esc(zh_label if is_zh else en_label)}</a>')
+        nav_items.append(f'<a class="nav-portal" href="{href}">{esc(zh_label if is_zh else en_label)}</a>')
     toggle_href = f"../{slug}.html" if is_zh else f"zh/{slug}.html"
     toggle_label = "EN" if is_zh else "中文"
     blocks = "".join(render_block(b, lang, prefix) for b in data["blocks"])
@@ -269,6 +310,7 @@ def render_page(slug, lang):
 </header>
 <main>
 {hero}
+    {render_portal(lang) if slug == "index" else ""}
   <div class="content-wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">{esc(home_label)}</a> / {esc(data["kicker"])}</nav>
     {blocks}

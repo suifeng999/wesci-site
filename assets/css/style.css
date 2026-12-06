@@ -262,6 +262,42 @@ a:hover { text-decoration: underline; }
 .site-footer a:hover { color: var(--white); }
 .footer-rights { margin-top: 18px; opacity: .75; }
 
+/* 二期在线服务入口（首页醒目横幅） */
+.nav-portal {
+  border: 1px solid var(--green-700) !important;
+  border-radius: 999px;
+  padding: 4px 12px !important;
+  color: var(--green-800) !important;
+  font-weight: 600;
+  margin-left: 4px;
+}
+.nav-portal:hover { background: var(--green-100); }
+.portal-band {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  padding: 34px 20px 40px;
+}
+.portal-inner { max-width: 1180px; margin: 0 auto; }
+.portal-head { text-align: center; margin-bottom: 22px; }
+.portal-head h2 { margin: 0 0 6px; color: var(--green-900); font-size: 22px; }
+.portal-head p { margin: 0; color: var(--muted); font-size: 14px; }
+.portal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.portal-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 20px 22px;
+  background: var(--green-100);
+  border: 1px solid var(--green-700);
+  border-radius: 10px;
+  text-decoration: none;
+  transition: transform .15s, box-shadow .15s;
+}
+.portal-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(18,61,23,.10); text-decoration: none; }
+.portal-name { font-size: 17px; font-weight: 700; color: var(--green-900); }
+.portal-desc { font-size: 13px; color: var(--ink); line-height: 1.5; flex: 1; }
+.portal-go { font-size: 13px; font-weight: 700; color: var(--green-700); }
+
 @media (max-width: 860px) {
   .nav-toggle { display: inline-block; }
   .site-nav { display: none; width: 100%; order: 3; flex-direction: column; gap: 6px; }
@@ -277,4 +313,8 @@ a:hover { text-decoration: underline; }
   .banner-stats { flex-wrap: wrap; }
   .stat { padding: 16px 24px 18px 0; }
   .stat + .stat { padding-left: 24px; }
+  .portal-band { padding: 28px 16px 32px; }
+  .portal-grid { grid-template-columns: 1fr; gap: 12px; }
+  .portal-card { padding: 16px 18px; }
+  .portal-head h2 { font-size: 20px; }
 }
