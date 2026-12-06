@@ -19,7 +19,7 @@ BANNER = {
         "title": "Community of Common Ecology",
         "lead": "An international academy registered in the United States, advancing ecology without borders through research, information, standards, evaluation and exchange.",
         "buttons": [
-            ("Become a Member", "membership.html"),
+            ("Become a Member", "https://member.wesci.world"),
             ("Explore Our Work", "work.html"),
             ("Contact WESCI", "contact.html"),
         ],
@@ -31,7 +31,7 @@ BANNER = {
         "title": "生态共同体",
         "lead": "一家在美国注册的国际生态科学组织，通过调查与研究、信息与咨询、标准与规范、评估与评价、科技交流，推动没有国界的生态合作。",
         "buttons": [
-            ("成为会员", "membership.html"),
+            ("成为会员", "https://member.wesci.world"),
             ("了解我们的工作", "work.html"),
             ("联系 WESCI", "contact.html"),
         ],
@@ -43,20 +43,19 @@ BANNER = {
 NAV = [
     ("index", "Home", "首页"),
     ("about", "About WESCI", "关于 WESCI"),
-    ("membership", "Membership", "会员"),
     ("work", "Science & Work", "科学与工作"),
     ("fellows", "Honors & Fellows", "荣誉与 Fellow"),
-    ("forum", "World Ecology Forum", "世界生态论坛"),
     ("network", "Network & Partners", "网络与合作"),
     ("news", "News & Publications", "新闻与出版"),
     ("disclosure", "Information Disclosure", "信息公开"),
     ("contact", "Contact", "联系"),
 ]
 
-# 二期子站入口：与会员站、论坛站双向互通
+# 二期子站入口：原 Membership / World Ecology Forum 栏目的内容已迁入对应子站，
+# 主站仅保留两个直达按钮，沿用原栏目名称。
 EXTERNAL_NAV = [
-    ("Member Portal", "https://member.wesci.world", "会员中心"),
-    ("Community Forum", "https://forum.wesci.world", "社区论坛"),
+    ("Membership", "https://member.wesci.world", "会员"),
+    ("World Ecology Forum", "https://forum.wesci.world", "世界生态论坛"),
 ]
 
 def S(h, *paras):
@@ -216,30 +215,27 @@ def render_banner(lang, prefix):
 PORTAL = {
     "en": {
         "title": "WESCI Online Services",
-        "sub": "One account, three connected sites. Sign in once and move between them freely.",
-        "member": ("Member Portal", "Self-service membership application, application status and the member directory."),
-        "forum": ("Community Forum", "Academic discussions, announcements and the conference platform."),
-        "account": ("Account Center", "Sign in, register and change your password for all WESCI services."),
+        "sub": "One account, two connected sites. Sign in once and move between them freely.",
+        "member": ("Membership", "Membership system, self-service application, application status and the member directory."),
+        "forum": ("World Ecology Forum", "WEcoF — WESCI's large-scale ecology academic and industry conference, with sessions and venue applications."),
         "go": "Go to site",
     },
     "zh": {
         "title": "WESCI 在线服务",
-        "sub": "一个账号，三个互通的网站。登录一次，即可在各站之间自由跳转。",
-        "member": ("会员中心", "自助申请入会、查询申请进度、浏览会员名录。"),
-        "forum": ("社区论坛", "学术交流、公告发布与会议平台。"),
-        "account": ("账号中心", "统一登录、注册与修改密码，通行所有 WESCI 服务。"),
+        "sub": "一个账号，两个互通的网站。登录一次，即可在各站之间自由跳转。",
+        "member": ("会员", "会员制度、自助申请入会、查询申请进度与浏览会员名录。"),
+        "forum": ("世界生态论坛", "WEcoF——世界生态科学院主办的大规模生态学术与产业交流大会，含各届会议与会址申请。"),
         "go": "进入网站",
     },
 }
 
 def render_portal(lang):
-    """首页在线服务入口：一眼可见的三张直达卡片。"""
+    """首页在线服务入口：两张直达卡片。"""
     p = PORTAL[lang]
     cards = ""
     for href, (name, desc) in [
         ("https://member.wesci.world", p["member"]),
         ("https://forum.wesci.world", p["forum"]),
-        ("https://auth.wesci.world", p["account"]),
     ]:
         cards += f'''<a class="portal-card" href="{href}">
       <span class="portal-name">{esc(name)}</span>
@@ -325,7 +321,7 @@ def render_page(slug, lang):
     <p>{esc(f["language"])}</p>
     <p>{esc(f["pending"])}</p>
     <p class="footer-rights">© 2026 {esc(f["rights"])}</p>
-    <p class="footer-services">{'<a href="https://member.wesci.world">会员中心</a> · <a href="https://forum.wesci.world">社区论坛</a>' if is_zh else '<a href="https://member.wesci.world">Member Portal</a> · <a href="https://forum.wesci.world">Community Forum</a>'}</p>
+    <p class="footer-services">{'<a href="https://member.wesci.world">会员</a> · <a href="https://forum.wesci.world">世界生态论坛</a>' if is_zh else '<a href="https://member.wesci.world">Membership</a> · <a href="https://forum.wesci.world">World Ecology Forum</a>'}</p>
   </div>
 </footer>
 <script src="{prefix}assets/js/main.js" data-form-status="{esc(FORM[lang]['success'])}" data-form-error="{esc(FORM[lang]['error'])}" data-email="{esc(SITE_CONFIG['email'])}"></script>
