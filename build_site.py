@@ -32,7 +32,7 @@ BANNER = {
         "lead": "一家在美国注册的国际生态科学组织，通过调查与研究、信息与咨询、标准与规范、评估与评价、科技交流，推动没有国界的生态合作。",
         "buttons": [
             ("成为会员", "https://member.wesci.world"),
-            ("标准与评价", "work.html"),
+            ("标准和评价", "work.html"),
             ("联系 WESCI", "contact.html"),
         ],
         "stat_1": ("五类", "长期工作领域"),
