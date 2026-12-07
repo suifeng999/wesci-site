@@ -1,8 +1,8 @@
 {
-  "title": "News & Publications | WESCI",
-  "kicker": "News & Publications",
-  "hero": "News & Publications",
-  "sub": "Announcements, official documents, research reports and media resources.",
+  "title": "News, Views & Articles | WESCI",
+  "kicker": "News, Views & Articles",
+  "hero": "News, Views & Articles",
+  "sub": "News, Official Documents, Research Reports & Perspectives, Announcements and Media Resources.",
   "blocks": [
     {
       "type": "cards",
@@ -21,6 +21,10 @@
           "text": "Reports and academic perspectives produced through the academic line."
         },
         {
+          "title": "Announcements",
+          "text": "Official announcements issued by the responsible departments and the Secretariat."
+        },
+        {
           "title": "Media Resources",
           "text": "Approved media materials and resources."
         }
@@ -34,9 +38,7 @@
     {
       "type": "section",
       "heading": "Publication rules",
-      "paras": [
-        "Academic and standards content is provided by the Think Tank, Standards and Evaluation Departments. Official documents are published in English. Each item shows its title, release date and responsible department."
-      ]
+      "paras": "Academic and standards content is provided by the Think Tank, Standards and Evaluation Departments. Official documents are published in English. Each item shows its title, release date and responsible department."
     }
   ]
 }

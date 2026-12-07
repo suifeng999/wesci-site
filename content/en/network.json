@@ -1,20 +1,16 @@
 {
-  "title": "Network & Partners | WESCI",
-  "kicker": "Network & Partners",
-  "hero": "Network & Partners",
-  "sub": "Branch offices, liaison offices and ecosystem partners are centrally managed.",
+  "title": "Partnerships & Liaison Network | WESCI",
+  "kicker": "Partnerships & Liaison Network",
+  "hero": "Partnerships & Liaison Network",
+  "sub": "Liaison Offices, Ecosystem Partners and the application pathways.",
   "blocks": [
     {
       "type": "cards",
-      "heading": "Three types of entities",
+      "heading": "Liaison entities",
       "items": [
         {
-          "title": "Branch Offices",
-          "text": "Established through initial review by the Secretariat, re-review by the President, and final authorization by the Council."
-        },
-        {
           "title": "Liaison Offices",
-          "text": "Established through initial review by the Secretary-General and approval by the President."
+          "text": "Established through initial review by the Secretary-General and approval by the President. A liaison office is a liaison entity, not a management authority."
         },
         {
           "title": "Ecosystem Partners",
@@ -24,14 +20,14 @@
     },
     {
       "type": "note",
-      "heading": "Terminology",
-      "text": "A liaison office is a liaison entity, not a management authority. All three types of entities are subject to centralized management and approval."
+      "heading": "Centralized management",
+      "text": "All liaison offices and ecosystem partners are subject to centralized management and approval. Branch offices are handled through the same application pathway and approved by the Council."
     },
     {
       "type": "section",
-      "heading": "Application pathway",
+      "heading": "Application Pathways",
       "paras": [
-        "Inquiries about establishing a branch office, liaison office or ecosystem partnership should be sent through the Contact page, with a brief description of the proposed entity, its ecological work and the region concerned. The relevant department will advise on the required documents and review steps."
+        "Inquiries about establishing a liaison office, ecosystem partnership or branch office should be sent through the Contact page with a brief description of the proposed entity, its ecological work and the region concerned. The Secretariat advises on required documents, coordinates qualification review and agreement checks, and submits the proposal for approval."
       ]
     },
     {

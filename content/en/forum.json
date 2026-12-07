@@ -2,18 +2,32 @@
   "title": "World Ecology Forum | WESCI",
   "kicker": "World Ecology Forum",
   "hero": "World Ecology Forum",
-  "sub": "WEcoF — a large-scale academic and industry exchange conference initiated by WESCI.",
+  "sub": "WEcoF — a large-scale ecology academic and industry exchange conference initiated by WESCI.",
   "blocks": [
     {
       "type": "section",
       "heading": "About WEcoF",
       "paras": [
-        "The World Ecology Forum is a large ecology academic and industry release and exchange conference initiated by WESCI. The main conference is, in principle, held every two to three years. Sub-venues may be established upon application and approval."
+        "The World Ecology Forum is a large ecology academic and industry release and exchange conference initiated by WESCI. Sub-venues may be established upon application and approval."
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Main Conference & Sub-venues",
+      "items": [
+        {
+          "title": "Main Conference",
+          "text": "Held in principle every two to three years; dates are determined by the Council."
+        },
+        {
+          "title": "Sub-venues",
+          "text": "Institution members may apply for temporary or permanent sub-venues, subject to review and approval."
+        }
       ]
     },
     {
       "type": "list",
-      "heading": "Agenda directions",
+      "heading": "Agenda",
       "items": [
         "Exchange of ecological science, technology and industry achievements.",
         "Evaluation and recognition of major breakthroughs.",
@@ -22,40 +36,35 @@
       ]
     },
     {
-      "type": "cards",
-      "heading": "Responsibilities",
-      "items": [
-        {
-          "title": "Organizing Committee",
-          "text": "Full-cycle planning, logistics coordination, participation organization and activity management."
-        },
-        {
-          "title": "Academic line",
-          "text": "Academic content, expert invitation and release of results, coordinated by the Vice President, Academic line."
-        }
+      "type": "section",
+      "heading": "Participate",
+      "paras": [
+        "Registration, abstract submission and conference updates are handled on the Forum site. Sign in with the unified WESCI account to register for a conference or apply for a sub-venue."
       ]
     },
     {
-      "type": "note",
-      "heading": "Current phase",
-      "text": "Online registration, abstract submission and multi-language conference pages are planned for a later phase. This page currently presents the forum system only."
+      "type": "section",
+      "heading": "Archives",
+      "paras": [
+        "Each edition has its own archive on the Forum site, with dates, location, theme, agenda and call for contributions. Past editions remain accessible."
+      ]
     },
     {
       "type": "cta",
-      "heading": "Related",
-      "text": "Explore related work areas.",
+      "heading": "Go to WEcoF",
+      "text": "Visit the World Ecology Forum site.",
       "links": [
         {
-          "label": "Science & Work",
-          "href": "work.html"
+          "label": "WEcoF home",
+          "href": "https://forum.wesci.world"
         },
         {
-          "label": "Honors & Fellows",
-          "href": "fellows.html"
+          "label": "Conferences",
+          "href": "https://forum.wesci.world/conferences"
         },
         {
-          "label": "Contact",
-          "href": "contact.html"
+          "label": "Venue applications",
+          "href": "https://forum.wesci.world/venues/apply"
         }
       ]
     }

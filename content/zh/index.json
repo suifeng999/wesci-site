@@ -8,9 +8,9 @@
       "type": "section",
       "heading": "主题理念",
       "paras": [
-        "最广泛的公众参与（multitudinousness）",
-        "开放包容（tolerance）",
-        "坚持基本理念与规则（persistence）"
+        "多元——最广泛的公众参与",
+        "包容——开放与接纳",
+        "持久——坚守根本理念与规则"
       ]
     },
     {
@@ -18,25 +18,32 @@
       "heading": "五类长期工作",
       "items": [
         {
-          "title": "生态调查与研究",
-          "text": "开展生态系统实地调查与研究。"
+          "title": "调查与研究",
+          "text": "生态系统实地调查与研究。"
         },
         {
-          "title": "生态信息与咨询",
-          "text": "提供生态领域的信息与咨询服务。"
+          "title": "信息与咨询",
+          "text": "生态信息与咨询服务。"
         },
         {
-          "title": "生态标准与规范",
-          "text": "研发国际生态标准与技术规范。"
+          "title": "标准与规范",
+          "text": "国际生态标准与技术规范。"
         },
         {
-          "title": "生态评估与评价",
-          "text": "依照公开标准开展生态系统状况评估。"
+          "title": "评估与评价",
+          "text": "依据已发布标准评估生态系统状况。"
         },
         {
-          "title": "生态科技交流",
-          "text": "推动生态科学与技术的交流合作。"
+          "title": "科技交流",
+          "text": "生态科学与技术交流。"
         }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "组织概览",
+      "paras": [
+        "WESCI 设八个一级栏目：首页、关于我们、会员、标准和评价、荣誉与会士、世界生态论坛、合作与联络、资讯、观点与文章。"
       ]
     },
     {
@@ -46,30 +53,30 @@
       "links": [
         {
           "label": "会员",
-          "href": "https://member.wesci.world"
+          "href": "membership.html"
         },
         {
-          "label": "科学与工作",
+          "label": "标准和评价",
           "href": "work.html"
         },
         {
-          "label": "荣誉与 Fellow",
+          "label": "荣誉与会士",
           "href": "fellows.html"
         },
         {
           "label": "世界生态论坛",
-          "href": "https://forum.wesci.world"
+          "href": "forum.html"
         },
         {
-          "label": "信息公开",
-          "href": "disclosure.html"
+          "label": "资讯、观点与文章",
+          "href": "news.html"
         }
       ]
     },
     {
       "type": "note",
       "heading": "官方语言说明",
-      "text": "英语为 WESCI 官方语言，所有公开官方文件均以英文展示；其他语言版本仅为辅助阅读版本。"
+      "text": "英文为 WESCI 官方语言。所有公开官方文件均以英文发布，其他语言版本仅供参考。"
     },
     {
       "type": "cta",
@@ -81,8 +88,8 @@
           "href": "https://member.wesci.world"
         },
         {
-          "label": "开展合作",
-          "href": "network.html"
+          "label": "参与论坛",
+          "href": "https://forum.wesci.world"
         },
         {
           "label": "联系 WESCI",

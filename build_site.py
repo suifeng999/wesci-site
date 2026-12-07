@@ -20,7 +20,7 @@ BANNER = {
         "lead": "An international academy registered in the United States, advancing ecology without borders through research, information, standards, evaluation and exchange.",
         "buttons": [
             ("Become a Member", "https://member.wesci.world"),
-            ("Explore Our Work", "work.html"),
+            ("Standards & Evaluation", "work.html"),
             ("Contact WESCI", "contact.html"),
         ],
         "stat_1": ("Five", "long-term work areas"),
@@ -32,7 +32,7 @@ BANNER = {
         "lead": "一家在美国注册的国际生态科学组织，通过调查与研究、信息与咨询、标准与规范、评估与评价、科技交流，推动没有国界的生态合作。",
         "buttons": [
             ("成为会员", "https://member.wesci.world"),
-            ("了解我们的工作", "work.html"),
+            ("标准与评价", "work.html"),
             ("联系 WESCI", "contact.html"),
         ],
         "stat_1": ("五类", "长期工作领域"),
@@ -40,23 +40,21 @@ BANNER = {
     },
 }
 
+# 2026-12-08：按《一级栏目规划修改.docx》恢复为 8 个一级栏目。
+# 信息公开、联系我们作为 About 的二级内容，仍保留独立页面供深链访问。
 NAV = [
     ("index", "Home", "首页"),
-    ("about", "About WESCI", "关于 WESCI"),
-    ("work", "Science & Work", "科学与工作"),
-    ("fellows", "Honors & Fellows", "荣誉与 Fellow"),
-    ("network", "Network & Partners", "网络与合作"),
-    ("news", "News & Publications", "新闻与出版"),
-    ("disclosure", "Information Disclosure", "信息公开"),
-    ("contact", "Contact", "联系"),
+    ("about", "About WESCI", "关于我们"),
+    ("membership", "Membership", "会员"),
+    ("work", "Standards & Evaluation", "标准和评价"),
+    ("fellows", "Honors & Fellows", "荣誉与会士"),
+    ("forum", "World Ecology Forum", "世界生态论坛"),
+    ("network", "Partnerships & Liaison Network", "合作与联络"),
+    ("news", "News, Views & Articles", "资讯、观点与文章"),
 ]
 
-# 二期子站入口：原 Membership / World Ecology Forum 栏目的内容已迁入对应子站，
-# 主站仅保留两个直达按钮，沿用原栏目名称。
-EXTERNAL_NAV = [
-    ("Membership", "https://member.wesci.world", "会员"),
-    ("World Ecology Forum", "https://forum.wesci.world", "世界生态论坛"),
-]
+# 子站入口保留在首页服务卡片与页脚，不再重复占用导航栏。
+EXTERNAL_NAV = []
 
 def S(h, *paras):
     return {"type": "section", "heading": h, "paras": list(paras)}

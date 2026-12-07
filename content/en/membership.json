@@ -11,7 +11,7 @@
     },
     {
       "type": "cards",
-      "heading": "Two membership categories",
+      "heading": "Membership categories",
       "items": [
         {
           "title": "Institution Membership",
@@ -19,13 +19,13 @@
         },
         {
           "title": "Individual Membership",
-          "text": "Scientists, experts, observers, informants and volunteers."
+          "text": "Scientists, experts, observers, informants, volunteers and honorary members."
         }
       ]
     },
     {
       "type": "steps",
-      "heading": "Application pathway",
+      "heading": "Application process",
       "items": [
         {
           "title": "1. Written application",
@@ -57,15 +57,30 @@
       ]
     },
     {
+      "type": "section",
+      "heading": "Renewal & Withdrawal",
+      "paras": [
+        "Membership renewal is handled by the responsible membership department and recorded by the Secretariat. A member may withdraw by written notice; withdrawal does not retroactively affect decisions already made by WESCI."
+      ]
+    },
+    {
       "type": "note",
       "heading": "Online services",
-      "text": "Online member registration, login, certificates, renewal and application tracking are not available in the current phase. This page presents the membership system only. For inquiries, please use the Contact page."
+      "text": "Self-service application, application status, the member directory and sign-in are available on the Membership site. Renewal and withdrawal remain handled by the Secretariat."
     },
     {
       "type": "cta",
-      "heading": "Inquiry",
+      "heading": "Member Login",
       "text": "Questions about membership?",
       "links": [
+        {
+          "label": "Go to Membership site",
+          "href": "https://member.wesci.world"
+        },
+        {
+          "label": "Sign in",
+          "href": "https://auth.wesci.world/login?next=https%3A%2F%2Fmember.wesci.world%2F"
+        },
         {
           "label": "Contact WESCI",
           "href": "contact.html"

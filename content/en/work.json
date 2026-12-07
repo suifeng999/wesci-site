@@ -1,44 +1,32 @@
 {
-  "title": "Science & Work | WESCI",
-  "kicker": "Science & Work",
-  "hero": "Five long-term work areas",
-  "sub": "The Constitution defines five long-term areas of work for WESCI.",
+  "title": "Standards & Evaluation | WESCI",
+  "kicker": "Standards & Evaluation",
+  "hero": "Standards & Evaluation",
+  "sub": "Ecological Standards & Norms and Ecological Evaluation & Assessment.",
   "blocks": [
     {
-      "type": "cards",
-      "heading": "Work areas",
-      "items": [
-        {
-          "title": "Ecological Investigation & Research",
-          "text": "Investigation and research on ecosystem conditions, providing a factual basis for WESCI's work."
-        },
-        {
-          "title": "Ecological Information & Consultation",
-          "text": "Collection and dissemination of ecological information, and consultation services for partners and the public."
-        },
-        {
-          "title": "Ecological Standards & Norms",
-          "text": "Development and revision of international ecological standards and technical norms, led by the Standards Department."
-        },
-        {
-          "title": "Ecological Evaluation & Assessment",
-          "text": "Assessment of global or regional ecosystem conditions and professional review of projects and awards against published standards, led by the Evaluation Department."
-        },
-        {
-          "title": "Ecological Science & Technology Exchange",
-          "text": "Exchange of scientific and technological achievements, including through the World Ecology Forum."
-        }
+      "type": "section",
+      "heading": "Ecological Standards & Norms",
+      "paras": [
+        "Development, revision and publication of international ecological standards and technical norms, led by the Standards Department. Published standards carry a version number and release date."
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Ecological Evaluation & Assessment",
+      "paras": [
+        "Assessment of global or regional ecosystem conditions against published standards, carried out by the Evaluation Department. Evaluation results are released with the applicable standard version and date."
       ]
     },
     {
       "type": "note",
       "heading": "Content ownership",
-      "text": "Academic content is provided by the Think Tank Department, the Standards Department and the Evaluation Department. Published standards carry a version number and release date. Evaluation work follows published standards."
+      "text": "Academic content is provided by the Think Tank Department, the Standards Department and the Evaluation Department. Evaluation work follows published standards."
     },
     {
       "type": "cta",
       "heading": "Related",
-      "text": "Learn more about WESCI's structure.",
+      "text": "Learn more about WESCI structure and exchange.",
       "links": [
         {
           "label": "About WESCI",
@@ -46,7 +34,11 @@
         },
         {
           "label": "World Ecology Forum",
-          "href": "https://forum.wesci.world"
+          "href": "forum.html"
+        },
+        {
+          "label": "News, Views & Articles",
+          "href": "news.html"
         }
       ]
     }

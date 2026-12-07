@@ -2,60 +2,69 @@
   "title": "世界生态论坛 | WESCI",
   "kicker": "世界生态论坛",
   "hero": "世界生态论坛",
-  "sub": "WEcoF — 由 WESCI 发起的大型生态学术与产业发布交流会议。",
+  "sub": "WEcoF——由 WESCI 发起的大规模生态学术与产业交流大会。",
   "blocks": [
     {
       "type": "section",
       "heading": "论坛简介",
       "paras": [
-        "世界生态论坛是由 WESCI 发起的大型生态学术与产业发布交流会议。主会原则上每 2 至 3 年召开一次，分会场可依程序申请设置。"
+        "世界生态论坛是由 WESCI 发起的大规模生态学术与产业成果发布交流大会，可依申请并经批准设立分会场。"
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "主会议与分会场",
+      "items": [
+        {
+          "title": "主会议",
+          "text": "原则上每 2–3 年举办一届，时间由理事会确定。"
+        },
+        {
+          "title": "分会场",
+          "text": "单位会员可申请设立临时性或永久性分会场，须经审核批准。"
+        }
       ]
     },
     {
       "type": "list",
       "heading": "议程方向",
       "items": [
-        "生态科技与产业交流。",
-        "重大突破的评价与表彰。",
-        "新晋 Fellow 与 Distinguished Fellow 的宣布。",
-        "生态改善贡献表彰。"
+        "交流生态科学、技术与产业成果。",
+        "评估并认可重大突破。",
+        "公布新增会士与杰出会士。",
+        "表彰对生态改善作出的贡献。"
       ]
     },
     {
-      "type": "cards",
-      "heading": "职责分工",
-      "items": [
-        {
-          "title": "论坛组委会",
-          "text": "负责论坛与学术年会全流程策划、后勤协调、参会组织与活动管理。"
-        },
-        {
-          "title": "学术线",
-          "text": "负责学术内容、专家邀请与成果发布，由学术副校长线协同承担。"
-        }
+      "type": "section",
+      "heading": "参与方式",
+      "paras": [
+        "大会报名、征文提交与会议动态均在论坛站办理。使用 WESCI 统一账号登录，即可报名参会或申请分会场。"
       ]
     },
     {
-      "type": "note",
-      "heading": "当前阶段",
-      "text": "在线报名、摘要投稿与多语言会议页面规划在后续阶段建设。本页面目前仅介绍论坛制度。"
+      "type": "section",
+      "heading": "历届归档",
+      "paras": [
+        "每届大会在论坛站均有独立归档，包含日期、地点、主题、议程与征文说明，往届内容持续可查。"
+      ]
     },
     {
       "type": "cta",
-      "heading": "相关内容",
-      "text": "查看相关的工作领域。",
+      "heading": "进入 WEcoF",
+      "text": "访问世界生态论坛网站。",
       "links": [
         {
-          "label": "科学与工作",
-          "href": "work.html"
+          "label": "论坛首页",
+          "href": "https://forum.wesci.world"
         },
         {
-          "label": "荣誉与 Fellow",
-          "href": "fellows.html"
+          "label": "历届大会",
+          "href": "https://forum.wesci.world/conferences"
         },
         {
-          "label": "联系",
-          "href": "contact.html"
+          "label": "会址申请",
+          "href": "https://forum.wesci.world/venues/apply"
         }
       ]
     }
