@@ -20,12 +20,12 @@ for lang_dir, prefix in [(".", ""), ("zh", "../")]:
         for href in re.findall(r'href="([^"#]+)"', text):
             if href.startswith(("http", "mailto:", "tel:")):
                 continue
-            target = (base / href).resolve()
+            target = (base / href.split("?")[0]).resolve()
             checked_links += 1
             if not target.exists():
                 errors.append(f"{path.relative_to(ROOT)}: broken link {href}")
         for src in re.findall(r'<script src="([^"]+)"', text) + re.findall(r'<link rel="stylesheet" href="([^"]+)"', text):
-            target = (base / src).resolve()
+            target = (base / src.split("?")[0]).resolve()
             if not target.exists():
                 errors.append(f"{path.relative_to(ROOT)}: missing asset {src}")
         if lang_dir == "zh":

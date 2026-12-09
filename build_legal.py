@@ -163,7 +163,7 @@ def build_page(slug, lang, blocks):
 <meta name="theme-color" content="#123d17">
 <link rel="icon" type="image/png" href="{prefix}assets/img/wesci-logo.png">
 <link rel="apple-touch-icon" href="{prefix}assets/img/wesci-logo.png">
-<link rel="stylesheet" href="{prefix}assets/css/style.css">
+<link rel="stylesheet" href="{prefix}assets/css/style.css?v=20261209">
 </head>
 <body>
 <header class="site-header">
@@ -261,7 +261,8 @@ def main():
         for lang, src in langs.items():
             blocks, items = doc_to_blocks(src, lang)
             out = ROOT / f"{slug}.html" if lang == "en" else ROOT / "zh" / f"{slug}.html"
-            out.write_text(build_page(slug, lang, blocks), encoding="utf-8")
+            with out.open("w", encoding="utf-8", newline="\n") as fh:
+                fh.write(build_page(slug, lang, blocks))
             tables = sum(1 for b in blocks if b["type"] == "table")
             paras = sum(1 for b in blocks if b["type"] == "para")
             print(f"{out.relative_to(ROOT)}: {paras} paragraphs, {tables} tables")
