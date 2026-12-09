@@ -175,6 +175,10 @@ a:hover { text-decoration: underline; }
 }
 .block p { margin: 0 0 12px; max-width: 900px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+.grid-five { grid-template-columns: repeat(6, 1fr); }
+.grid-five > .card { grid-column: span 2; }
+.grid-five > .card:nth-child(4) { grid-column: 2 / span 2; }
+.grid-five > .card:nth-child(5) { grid-column: 4 / span 2; }
 .card {
   background: var(--green-050);
   border: 1px solid var(--line);
@@ -317,6 +321,7 @@ a:hover { text-decoration: underline; }
   .portal-grid { grid-template-columns: 1fr; gap: 12px; }
   .portal-card { padding: 16px 18px; }
   .portal-head h2 { font-size: 20px; }
+  .grid-five > .card { grid-column: 1 / -1; }
 }
 
 /* === 法律文件正文（隐私政策与使用条款 V1.0）=== */

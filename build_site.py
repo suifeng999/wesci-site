@@ -139,7 +139,8 @@ def render_block(block, lang, prefix):
             f'<article class="card"><h3>{esc(title)}</h3><p>{esc(text)}</p></article>'
             for title, text in (_title_text(it) for it in block["items"])
         )
-        return f'<section class="block"><h2>{esc(block["heading"])}</h2><div class="grid">{cards}</div></section>'
+        gcls = "grid grid-five" if len(block["items"]) == 5 else "grid"
+        return f'<section class="block"><h2>{esc(block["heading"])}</h2><div class="{gcls}">{cards}</div></section>'
     if t == "list":
         items = "".join(f"<li>{esc(i)}</li>" for i in block["items"])
         return f'<section class="block"><h2>{esc(block["heading"])}</h2><ul class="clean-list">{items}</ul></section>'
@@ -283,7 +284,7 @@ def render_page(slug, lang):
 <meta name="theme-color" content="#123d17">
 <link rel="icon" type="image/png" href="{prefix}assets/img/wesci-logo.png">
 <link rel="apple-touch-icon" href="{prefix}assets/img/wesci-logo.png">
-<link rel="stylesheet" href="{prefix}assets/css/style.css?v=20261209">
+<link rel="stylesheet" href="{prefix}assets/css/style.css?v=20261209b">
 </head>
 <body>
 <header class="site-header">

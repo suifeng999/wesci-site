@@ -163,7 +163,7 @@ def build_page(slug, lang, blocks):
 <meta name="theme-color" content="#123d17">
 <link rel="icon" type="image/png" href="{prefix}assets/img/wesci-logo.png">
 <link rel="apple-touch-icon" href="{prefix}assets/img/wesci-logo.png">
-<link rel="stylesheet" href="{prefix}assets/css/style.css?v=20261209">
+<link rel="stylesheet" href="{prefix}assets/css/style.css?v=20261209b">
 </head>
 <body>
 <header class="site-header">
