@@ -7,7 +7,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 PAGES = ["index", "about", "membership", "work", "fellows", "forum",
-         "network", "news", "disclosure", "contact"]
+         "network", "news", "disclosure", "contact", "privacy-policy"]
 
 errors = []
 checked_links = 0

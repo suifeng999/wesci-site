@@ -318,3 +318,32 @@ a:hover { text-decoration: underline; }
   .portal-card { padding: 16px 18px; }
   .portal-head h2 { font-size: 20px; }
 }
+
+/* === 法律文件正文（隐私政策与使用条款 V1.0）=== */
+.legal-doc { max-width: 980px; }
+.legal-note { margin-bottom: 26px; }
+.legal-title { font-size: 20px; font-weight: 700; color: var(--green-900); margin: 18px 0 4px; }
+.legal-meta { font-size: 13.5px; color: var(--muted); margin: 2px 0; }
+.legal-part {
+  margin: 34px 0 14px; padding: 10px 16px;
+  background: var(--green-900); color: var(--white);
+  border-radius: 8px; font-size: 20px; line-height: 1.5;
+}
+.legal-sec { margin: 24px 0 8px; font-size: 17px; color: var(--green-900); }
+.legal-p { margin: 8px 0; line-height: 1.85; font-size: 15px; }
+.legal-table-wrap { overflow-x: auto; margin: 16px 0 22px; }
+.legal-table {
+  width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.6;
+  min-width: 640px;
+}
+.legal-table th, .legal-table td {
+  border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top;
+}
+.legal-table thead th { background: var(--green-100); color: var(--green-900); font-weight: 700; }
+.legal-table tbody tr:nth-child(even) { background: var(--green-050); }
+@media (max-width: 860px) {
+  .legal-part { font-size: 18px; }
+  .legal-sec { font-size: 16px; }
+  .legal-p { font-size: 14.5px; }
+  .legal-table { font-size: 13px; }
+}

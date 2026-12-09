@@ -84,13 +84,13 @@ FOOTER = {
     "en": {
         "official": "Official website: www.wesci.world",
         "language": "Official language: English. Chinese is an unofficial translation; in case of discrepancy, the English original prevails.",
-        "pending": "Privacy Policy and Terms of Use: under review (not yet published).",
+        "pending": "Privacy Policy and Terms of Use:",
         "rights": "World Academy of Ecology Sciences. All rights reserved.",
     },
     "zh": {
         "official": "官方域名：www.wesci.world",
         "language": "英语为官方语言。本译文非官方文件，如与英文原文不一致，以英文原文为准。",
-        "pending": "隐私政策与使用条款：审核中（暂未发布）。",
+        "pending": "隐私政策与使用条款：",
         "rights": "世界生态科学院 版权所有。",
     },
 }
@@ -317,7 +317,7 @@ def render_page(slug, lang):
     <p>{esc(f["official"])}</p>
     <p><a href="mailto:{esc(SITE_CONFIG['email'])}">{esc(SITE_CONFIG['email'])}</a></p>
     <p>{esc(f["language"])}</p>
-    <p>{esc(f["pending"])}</p>
+    <p><a href="{prefix}privacy-policy.html">{esc(f["pending"])} {'Version 1.0' if not is_zh else 'V1.0'}</a></p>
     <p class="footer-rights">© 2026 {esc(f["rights"])}</p>
     <p class="footer-services">{'<a href="https://member.wesci.world">会员</a> · <a href="https://forum.wesci.world">世界生态论坛</a>' if is_zh else '<a href="https://member.wesci.world">Membership</a> · <a href="https://forum.wesci.world">World Ecology Forum</a>'}</p>
   </div>
