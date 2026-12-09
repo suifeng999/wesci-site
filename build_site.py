@@ -317,7 +317,7 @@ def render_page(slug, lang):
     <p>{esc(f["official"])}</p>
     <p><a href="mailto:{esc(SITE_CONFIG['email'])}">{esc(SITE_CONFIG['email'])}</a></p>
     <p>{esc(f["language"])}</p>
-    <p><a href="{prefix}privacy-policy.html">{esc(f["pending"])} {'Version 1.0' if not is_zh else 'V1.0'}</a></p>
+    <p><a href="privacy-policy.html">{esc(f["pending"])} {'Version 1.0' if not is_zh else 'V1.0'}</a></p>
     <p class="footer-rights">© 2026 {esc(f["rights"])}</p>
     <p class="footer-services">{'<a href="https://member.wesci.world">会员</a> · <a href="https://forum.wesci.world">世界生态论坛</a>' if is_zh else '<a href="https://member.wesci.world">Membership</a> · <a href="https://forum.wesci.world">World Ecology Forum</a>'}</p>
   </div>
